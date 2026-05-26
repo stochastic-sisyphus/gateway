@@ -18,6 +18,7 @@ const OpenrouterAPIConfig: ProviderAPIConfig = {
         return '';
     }
   },
+  getProxyEndpoint: ({ reqPath, reqQuery }) => '/v1' + reqPath + reqQuery,
 };
 
 export default OpenrouterAPIConfig;
